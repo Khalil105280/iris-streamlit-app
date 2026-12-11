@@ -4,8 +4,7 @@ import joblib
 from pathlib import Path
 from streamlit import runtime
 
-MODEL_PATH = "models/iris_model.joblib"
-
+MODEL_PATH = Path(r"C:\TP01\models\iris_model.joblib")
 
 @st.cache_resource
 def load_model():
